@@ -1,0 +1,1 @@
+After [creating a program](./cast_brief), if we are not satisfied with the layout, we can continue to add, delete, or modify sub-screens. If the layout is fine, we can fill in the corresponding [materials](./media_brief) in each sub-screen. Of course, the actual operation is intertwined, and there is no fixed order.

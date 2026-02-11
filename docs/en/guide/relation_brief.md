@@ -1,0 +1,3 @@
+The delivery relationship is the correspondence between programs and devices, as well as playback parameters. It links programs and devices, allowing one program to be delivered to multiple devices, or multiple programs to be delivered to one device, creating a many-to-many relationship. When multiple programs are delivered to one device, playback schedule parameters can be configured to play different programs at different times.
+
+![relation_brief](relation_brief.jpg)

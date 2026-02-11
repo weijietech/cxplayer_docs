@@ -1,0 +1,8 @@
+node_modules
+pnpm-lock.yaml
+docs/.vitepress/cache
+docs/.vitepress/dist
+**/*.DS_Store
+package-lock.json
+docs/localIgnore
+docs_kzz

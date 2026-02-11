@@ -1,0 +1,62 @@
+*, body {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin-bottom: 12px;
+  font-size: 14px;
+  line-height: 22px;
+  color: #333333;
+}
+
+a {
+  font-size: 14px;
+  text-decoration: none;
+  color: #2880D9;
+}
+
+.container {
+  padding: 15px;
+}
+
+.header {
+  font-size: 16px;
+  font: 600;
+  color: #2880D9;
+  text-align: center;
+}
+
+.title-1 {
+  font-size: 16px;
+  color: black;
+  font-weight: 500;
+}
+
+table,td,th {
+  border:1px solid #C0C4CC;
+}
+
+table {
+  width:100%;
+  margin-bottom: 12px;
+  border-collapse: collapse;
+}
+
+td, th {
+  text-align: center;
+  padding: 6px;
+}
+
+th {
+  font-size: 14px;
+  color: black;
+  font-weight: 500;
+}
+th:first-child {
+  width: 40px;
+}
+td {
+  font-size: 14px;
+  color: #333333;
+}
